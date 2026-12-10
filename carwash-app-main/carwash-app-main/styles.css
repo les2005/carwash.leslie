@@ -1,0 +1,121 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #0f172a; /* azul oscuro moderno */
+    color: white;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 20px;
+    background: #1e293b;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.header p {
+    margin: 5px 0 0;
+    color: #cbd5e1;
+}
+
+/* TABS */
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px;
+}
+
+.tabs button {
+    background: #2563eb;
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.tabs button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+/* SECCIONES */
+.seccion {
+    display: none;
+    background: #1e293b;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 12px;
+    width: 360px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* INPUTS */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+    outline: none;
+}
+
+/* BOTONES */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    background: #22c55e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #16a34a;
+    transform: scale(1.02);
+}
+
+/* LISTAS */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+li {
+    background: #334155;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* BOTONES CRUD */
+li button {
+    width: auto;
+    padding: 5px 8px;
+    margin-left: 5px;
+    font-size: 12px;
+}
